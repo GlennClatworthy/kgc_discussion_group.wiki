@@ -157,7 +157,7 @@ Themes:
 | Suggested by  | Primary Actor      | Description                  | Goal                    | Pre-condition | Post-condition |
 | :------------ | :----------------: | :--------------------------: | :---------------------: | :----------------: | ------------------: |
 | Bob Lucas     | Bookclub Member    | Use "follow-your-nose" to discover relevant information about a particular topic |
-| Second row    | **Cell**      | *Cell*               |
+| Glenn Clatworthy    | Bookclub Member  | SPARQL book queries  |I want to be able run SPARQL queries—and my own variations—on all example datasets supplied by book authors through an online interface | The user must be a book club participant or someone otherwise authorized to access book examples. | The user will be able to write and run SPARQL queries on example data |
 | Third row     | Cell that spans across two columns  ||
 [Table caption, works as a reference][section-mmd-tables-table1] 
 
