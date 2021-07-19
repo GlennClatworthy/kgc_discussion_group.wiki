@@ -1,1 +1,1 @@
-Welcome to the kgc_discussion_group wiki!
+This section is where group members will collaborate on the individual steps of defining and building ontologies and taxonomies, including use cases, competency questions, and other process-related documents.
