@@ -162,3 +162,14 @@ Multimarkdown test for sheet view:
 | Third row     | Cell that spans across two columns  ||
 [Table caption, works as a reference][section-mmd-tables-table1] 
 
+Suggested by	Primary Actor	Name	Goal	Pre-condition	Post-condition
+Robert Muil	Bookclub Member	Generate a learning path for a specified Topic	Be able to retrieve an ordered list of learning resources to proceed through, in order to learn a specified Topic with minimal unnecessary reading and diversion.	Have a mechanism to specify a 'starting place' - e.g. completed uni courses, a set of already known topics, etc. Have a mechanism to prioritise overlapping resources.	The specified Topic is sufficient understood by the actor. Minimal extraneous material has been consumed, given actor's starting place.
+Bob Lucas	Bookclub Member	Use "follow-your-nose" to discover relevant information about a particular topic			
+Glenn Clatworthy	Bookclub Member	SPARQL book queries	I want to be able run SPARQL queries—and my own variations—on all example datasets supplied by book authors through an online interface	The user must be a book club participant or someone otherwise authorized to access book examples.	The user will be able to write and run SPARQL queries on example data
+	Community	Direct new members to a central information hub	Help new members 		
+Glenn Clatworthy	Community	KGC ontology queries	I want to be able to access the complete triple store documenting the Knowledge Graph Conference ontology via SPARQL queries or a web-based interface	Book team leadership sign off on public documentation and access levels	The user is able to query the entire KGC ontology
+Matei Canavra	Bookclub Member	Discover tools for achieving particular goal			
+	Organization	? Upskill your workforce or team			
+Glenn Clatworthy	Community	Concept search based on taxonomy 	I'm trying to understand specific concepts or terms and want to find the clearest, most direct path to an answer in the books, bookclub video sections, or wiki	The user is a novice in the subject area and needs clear-cut direction	The user is confident that they understand the concept or term
+	Bookclub Member	Review missed bookclub session			
+Matei Canavra	Bookclub Member	Discover new information across multiple bookclubs			
