@@ -154,10 +154,12 @@ Themes:
 [Collective Brainstorm](https://www.notion.so/591c90a12f7644ee8dbc37d3227908e9)
 
 
-| Suggested by  | Primary Actor      | Description                  | Goal                    | Pre-condition | Post-condition |
+| Suggested by  | Primary Actor      | Title                  | Goal                    | Pre-condition | Post-condition |
 | :------------ | :---------------- | :-------------------------- | :--------------------- | :---------------- | ------------------ |
-| Bob Lucas     | Bookclub Member    | Use "follow-your-nose" to discover relevant information about a particular topic |
+| Bob Lucas     | Bookclub Member    | Follow Your Nose |Use "follow-your-nose" to discover relevant information about a particular topic |
 | Glenn Clatworthy    | Bookclub Member  | SPARQL book queries  |I want to be able run SPARQL queries—and my own variations—on all example datasets supplied by book authors through an online interface | The user must be a book club participant or someone otherwise authorized to access book examples. | The user will be able to write and run SPARQL queries on example data |
-| Third row     | Cell that spans across two columns  ||
+| Glenn Clatworthy | Community | KGC Ontology Queries
+
+
 [Table caption, works as a reference][section-mmd-tables-table1] 
 
