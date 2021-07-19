@@ -153,11 +153,10 @@ Themes:
 
 [Collective Brainstorm](https://www.notion.so/591c90a12f7644ee8dbc37d3227908e9)
 
-Multimarkdown test for sheet view:
 
-| First Header  | Second Header | Third Header         |
-| :------------ | :-----------: | -------------------: |
-| First row     | Data          | Very long data entry |
+| Suggested by  | Primary Actor      | Description                  | Goal                    | Pre-condition | Post-condition |
+| :------------ | :----------------: | :--------------------------: | :---------------------: | :----------------: | ------------------: |
+| Bob Lucas     | Bookclub Member    | Use "follow-your-nose" to discover relevant information about a particular topic |
 | Second row    | **Cell**      | *Cell*               |
 | Third row     | Cell that spans across two columns  ||
 [Table caption, works as a reference][section-mmd-tables-table1] 
