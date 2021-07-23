@@ -13,9 +13,9 @@
     - **Primary Actor:** Student, researcher, or bookclub member
     - **Secondary Actor(s):** Individual(s) organizing and/or indexing content
 
-    ## Steve Gillespie
+## Steve Gillespie
 
-1. ***Use Case Description Information*** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
+1. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
     - **Name:** Taxonomy Search
     - **Goal:** I want to be able to identify all book content—and related materials and sessions—related to a concept in a master taxonomy
     - **Use Case Team Leader/Members:** All KGC members
@@ -24,8 +24,8 @@
     - **Primary Actor:** Potentially any interested party
     - **Secondary Actor(s):** Bookclub taxonomy designers, interface designers, KGC leadership
 
-    ## Steve Gillespie
-
+ ## Steve Gillespie
+1. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
     - **Use Case Description Information: [insert]**
     - **Name:** How-to
     - **Goal:** I want to learn how to accomplish a task (e.g. SPARQL queries, ontology and taxonomy development)
@@ -36,6 +36,8 @@
     - **Secondary Actor(s):** Bookclub ontology designers, interface designers, KGC leadership
 
     ## Bob Lucas
+
+1. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
 
     - **Name:** Find Information
     - **Goal:** As a book club member, I want to find information relative to a specific subject of interest [See Glenn's first use case]
