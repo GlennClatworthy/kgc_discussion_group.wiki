@@ -13,26 +13,6 @@
     - **Primary Actor:** Student, researcher, or bookclub member
     - **Secondary Actor(s):** Individual(s) organizing and/or indexing content
 
-2. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
-    - **Name:** SPARQL Book Queries
-    - **Goal:** I want to be able run SPARQL queries—and my own variations—on all example datasets supplied by book authors through an online interface—for those that supply the datasets
-    - **Use Case Team Leader/Members:** Book authors as well as any members or affiliates providing technical support
-    - **Pre-condition:** The user must be a book club participant or someone otherwise authorized to access book examples.
-    - **Post-condition:** The user must be able to write and run SPARQL queries on example data
-    - **Constraints/Issues/Risks:** Defining what constitutes a valid user for the datasets
-    - **Trigger Event(s):** User encounters examples in relevant book materials
-    - **Primary Actor:** Book club or KGC member
-    - **Secondary Actor(s):** Book authors and technical support
-
-3. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
-    - **Name:** KGC Ontology Queries
-    - **Goal:** I want to be able to access the complete triple store documenting the Knowledge Graph Conference ontology via SPARQL queries or a web-based interface
-    - **Use Case Team Leader/Members:** Book club ontology group as well as appropriate KGC executives and managers
-    - **Pre-condition:** Book team leadership should sign off on public documentation and access
-    - **Trigger Event(s):** User navigates to a KGC search page
-    - **Primary Actor:** Potentially any interested party
-    - **Secondary Actor(s):** Bookclub ontology designers, interface designers, KGC leadership
-
     ## Steve Gillespie
 
     1. **Use Case Description Information** Employ taxonomy to identify related content in books
