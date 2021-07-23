@@ -24,11 +24,11 @@
     - **Primary Actor:** Potentially any interested party
     - **Secondary Actor(s):** Bookclub taxonomy designers, interface designers, KGC leadership
 
-    ## Gaurav Jaglan
+    ## Steve Gillespie
 
     - **Use Case Description Information: [insert]**
-    - **Name:** KGC Ontology Queries
-    - **Goal:** I want to be able to access the complete triple store documenting the Knowledge Graph Conference ontology via SPARQL queries or a web-based interface
+    - **Name:** How-to
+    - **Goal:** I want to learn how to accomplish a task (e.g. SPARQL queries, ontology and taxonomy development)
     - **Use Case Team Leader/Members:** Book club ontology group as well as appropriate KGC executives and managers
     - **Pre-condition:** Book team leadership should sign off on public documentation and access
     - **Trigger Event(s):** User navigates to a KGC search page
