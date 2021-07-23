@@ -3,7 +3,8 @@
 ## Glenn Clatworthy
 
 1. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
-    - **Name:** Concept search based on taxonomy
+
+    - **Name:** Concept Search Based on Taxonomy
     - **Goal:** I'm trying to understand specific concepts or terms and want to find the *clearest, most direct path* to an answer in the books, bookclub video sections, or wiki
     - **Use Case Team Leader/Members:** Bookclub ontology designers; taxonomists
     - **Pre-condition:** The user is a novice in the subject area and needs clear-cut direction
@@ -28,6 +29,16 @@
 
     - **Name:** How-to
     - **Goal:** I want to learn how to accomplish a task (e.g. SPARQL queries, ontology and taxonomy development)
+    - **Use Case Team Leader/Members:** Book club ontology group as well as appropriate KGC executives and managers
+    - **Pre-condition:** Book team leadership should sign off on public documentation and access
+    - **Trigger Event(s):** User navigates to a KGC search page
+    - **Primary Actor:** Potentially any interested party
+    - **Secondary Actor(s):** Bookclub ontology designers, interface designers, KGC leadership
+
+3. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
+
+    - **Name:** Related and Unrelated Terms
+    - **Goal:** I want to learn how particular terms or concepts relate--or don't relate--to each other
     - **Use Case Team Leader/Members:** Book club ontology group as well as appropriate KGC executives and managers
     - **Pre-condition:** Book team leadership should sign off on public documentation and access
     - **Trigger Event(s):** User navigates to a KGC search page
