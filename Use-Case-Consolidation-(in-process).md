@@ -15,7 +15,7 @@
 
     ## Steve Gillespie
 
-    1. **Use Case Description Information** Employ taxonomy to identify related content in books
+    1. Use Case Description Information The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
     - **Name:** Taxonomy Search
     - **Goal:** I want to be able to identify all book content—and related materials and sessions—related to a concept in a master taxonomy
     - **Use Case Team Leader/Members:** All KGC members
