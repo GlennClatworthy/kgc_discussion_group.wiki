@@ -24,8 +24,7 @@
     - **Primary Actor:** Potentially any interested party
     - **Secondary Actor(s):** Bookclub taxonomy designers, interface designers, KGC leadership
 
- ## Steve Gillespie
-1. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
+2. **Use Case Description Information** The following defines information that pertains to this particular use case. Each piece of information is important in understanding the purpose behind the use case.
     - **Use Case Description Information: [insert]**
     - **Name:** How-to
     - **Goal:** I want to learn how to accomplish a task (e.g. SPARQL queries, ontology and taxonomy development)
