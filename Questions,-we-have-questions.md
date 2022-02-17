@@ -15,3 +15,4 @@ Not in final order:
 * What is SPARQL? I've heard that it's similar to SQL (the Structured Query Language). How are they similar and different?
 * Do I need to add entity tags like @en to my values in RDF?
 * How do I filter on partial strings when I'm writing a SPARQL query?
+* How do I find SPARQL endpoints and connect them in my queries? Is it better to download the RDF files and import them into my own triple store?
