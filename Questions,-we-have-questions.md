@@ -1,12 +1,15 @@
 Not in final order:
 
 * What is the minimum "stack" (software and standards) that I could use to design, add data to, and query a linked data model?
-* What does RDFS (RDF Schema) add to RDF (the Resource Description Format)? Why would I use it in my model?
+* What does RDFS (RDF Schema) add to RDF (the Resource Description Format)? Why would I use it in my ontology?
+* At one point does a class turn into a resource?
 * I'm frightened by the apparent complexity of OWL (the Web Ontology Language). What problems or challenges does it solve?
 * What is the difference between an RDF class and an OWL class?
+* A lot of the OWL-related references in particular seem to refer to logic. How much logic do I really need to know to design and use ontologies?
 * Can you give me an example of inference in action? Is it primarily used by ontology tools to check logic or can it be invoked using triple stores?
 * How can the same values or URIs be used both subjects and predicates in triples? Aren't they fundamentally different?
 * What is the difference between a URL, URI, and URN?
+* What is this hash vs. slash business? What does it take to redirect browsers to different versions of my data?
 * If anyone can say anything about anything (the semantic web AAA slogan), how can I trust the results of combined data sources?
 * What is the difference between an RDF triple store and a property graph? Why would someone choose to use one over the other?
 * What is SPARQL? I've heard that it's similar to SQL (the Structured Query Language). How are they similar and different?
