@@ -1,4 +1,4 @@
-Not in final order:
+In progress and not in final order:
 
 * What is the minimum "stack" (software and standards) that I could use to design, add data to, and query a linked data model?
 * What does RDFS (RDF Schema) add to RDF (the Resource Description Format)? Why would I use it in my ontology?
