@@ -5,7 +5,7 @@ Not in final order:
 * At one point does a class turn into a resource?
 * I'm frightened by the apparent complexity of OWL (the Web Ontology Language). What problems or challenges does it solve?
 * What is the difference between an RDF class and an OWL class?
-* A lot of the OWL-related references in particular seem to refer to logic. How much logic do I really need to know to design and use ontologies?
+* Many of the OWL-related references in particular seem to refer to logic. How much logic do I really need to know to design and use ontologies?
 * Can you give me an example of inference in action? Is it primarily used by ontology tools to check logic or can it be invoked using triple stores?
 * How can the same values or URIs be used both subjects and predicates in triples? Aren't they fundamentally different?
 * What is the difference between a URL, URI, and URN?
