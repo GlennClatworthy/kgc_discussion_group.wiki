@@ -2,7 +2,8 @@ In progress and not in final order:
 
 * What is the minimum "stack" (software and standards) that I could use to design, add data to, and query a linked data model?
 * What does RDFS (RDF Schema) add to RDF (the Resource Description Format)? Why would I use it in my ontology?
-* At one point does a class turn into a resource?
+* At what point in an ontology design does a class turn into a resource? That is, how do you know that you're referring not to a group of things but to a specific thing?
+* Is there a single "right" combination of properties, classes, and resources to describe what you're modeling, or can there be many different ways of describing a collection?
 * I'm frightened by the apparent complexity of OWL (the Web Ontology Language). What problems or challenges does it solve?
 * What is the difference between an RDF class and an OWL class?
 * Many of the OWL-related references in particular seem to refer to logic. How much logic do I really need to know to design and use ontologies?
