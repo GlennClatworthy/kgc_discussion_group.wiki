@@ -22,3 +22,4 @@ In progress and not in final order:
 * Why should I format my data in RDF? Isn't it just easier to import it as a worksheet into a knowledge graph application?
 * What is the difference between the various serialization formats? What are the strengths and weaknesses of each? Which is the best for beginners?
 * What is a "graph" within the context of an RDF file? Why would I need one and how would I create in RDF?
+* What is "dereferencing"? Can you show us an example of it in the wild?
