@@ -23,4 +23,7 @@ In progress and not in final order:
 * What is the difference between the various serialization formats? What are the strengths and weaknesses of each? Which is the best for beginners?
 * What is a "graph" within the context of an RDF file? Why would I need one and how would I create in RDF?
 * What is "dereferencing"? Can you show us an example of it in the wild?
-* What is "reification" and why is it important? How would I implement it in different graph systems?
+* Reification:
+   * What is it?
+   * Why is it important?
+   * How would I implement it in different graph systems?
