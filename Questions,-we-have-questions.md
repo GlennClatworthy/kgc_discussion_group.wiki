@@ -10,7 +10,9 @@ In progress and not in final order:
 * Can you give me an example of inference in action? Is it primarily used by ontology tools to check logic or can it be invoked using triple stores?
 * How can the same values or URIs be used both subjects and predicates in triples? Aren't they fundamentally different?
 * What is the difference between a URL, URI, and URN?
-* What is this hash vs. slash business? What does it take to redirect browsers to different formats of my data?
+* What is this hash vs. slash business?
+   * How do I point to an RDF file in a URI without using an extension like “.RDF”?
+   * What does it take to redirect browsers to different formats of my data?
 * If anyone can say anything about anything (the semantic web AAA slogan), how can I trust the results of combined data sources?
 * What is the difference between an RDF triple store and a property graph? Why would someone choose to use one over the other?
 * What is SPARQL? I've heard that it's similar to SQL (the Structured Query Language). How are they similar and different?
