@@ -8,7 +8,7 @@ In progress and not in final order:
 * What is the difference between an RDF class and an OWL class?
 * Many of the OWL-related references in particular seem to refer to logic. How much logic do I really need to know to design and use ontologies?
 * Can you give me an example of inference in action? Is it primarily used by ontology tools to check logic or can it be invoked using triple stores?
-* How can the same values or URIs be used both subjects and predicates in triples? Aren't they fundamentally different?
+* How can the same values or URIs be used both subjects and objects in triples? Aren't they either one thing or the other?
 * What is the difference between a URL, URI, and URN?
 * What is this hash vs. slash business?
    * How do I point to an RDF file in a URI without using an extension like “.rdf”?
@@ -22,7 +22,7 @@ In progress and not in final order:
    * How do I filter on partial strings when I'm writing a SPARQL query?
    * How do I find SPARQL endpoints and connect to them in my queries? Is it better to download the RDF files and import them into my own triple store?
 * Do I need to add entity or language tags like “@en” to my values in RDF?
-* Why should I format my data in RDF? Isn't it just easier to import it as a worksheet into a knowledge graph application?
+* Why should I create my data in RDF? Isn't it just easier to import worksheet data into a knowledge graph application?
 * What is the difference between the various serialization formats? What are the strengths and weaknesses of each? Which is the best for beginners?
 * What is a "graph" within the context of an RDF file? Why would I need one and how would I create in RDF?
 * What is "dereferencing"? Can you show us an example of it in the wild?
@@ -30,3 +30,7 @@ In progress and not in final order:
    * What is it?
    * Why is it important?
    * How would I implement it in different graph systems?
+* Schema.org:
+   * What is Schema.org?
+   * How do I navigate Schema.org’s user interface?
+   * How do I embed properties and classes from Schema.org into my own ontology?
