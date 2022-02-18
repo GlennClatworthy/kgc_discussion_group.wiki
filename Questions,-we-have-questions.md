@@ -15,10 +15,13 @@ In progress and not in final order:
    * What does it take to redirect browsers to different formats of my data?
 * If anyone can say anything about anything (the semantic web AAA slogan), how can I trust the results of combined data sources?
 * What is the difference between an RDF triple store and a property graph? Why would someone choose to use one over the other?
-* What is SPARQL? I've heard that it's similar to SQL (the Structured Query Language). How are they similar and different?
-* Do I need to add entity tags like @en to my values in RDF?
-* How do I filter on partial strings when I'm writing a SPARQL query?
-* How do I find SPARQL endpoints and connect to them in my queries? Is it better to download the RDF files and import them into my own triple store?
+* SPARQL:
+   * What is SPARQL?
+   * What are the basics of using SPARQL to query a graph database?
+   * How is SPARQL similar to and different from SQL (the Structured Query Language)?
+   * How do I filter on partial strings when I'm writing a SPARQL query?
+   * How do I find SPARQL endpoints and connect to them in my queries? Is it better to download the RDF files and import them into my own triple store?
+* Do I need to add entity or language tags like “@en” to my values in RDF?
 * Why should I format my data in RDF? Isn't it just easier to import it as a worksheet into a knowledge graph application?
 * What is the difference between the various serialization formats? What are the strengths and weaknesses of each? Which is the best for beginners?
 * What is a "graph" within the context of an RDF file? Why would I need one and how would I create in RDF?
