@@ -19,3 +19,6 @@ In progress and not in final order:
 * Do I need to add entity tags like @en to my values in RDF?
 * How do I filter on partial strings when I'm writing a SPARQL query?
 * How do I find SPARQL endpoints and connect to them in my queries? Is it better to download the RDF files and import them into my own triple store?
+* Why should I format my data in RDF? Isn't it just easier to import it as a worksheet into a knowledge graph application?
+* What is the difference between the various serialization formats? What are the strengths and weaknesses of each? Which is the best for beginners?
+* What is a "graph" within the context of an RDF file? Why would I need one and how would I create in RDF?
