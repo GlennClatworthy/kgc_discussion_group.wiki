@@ -27,9 +27,9 @@ In progress and not in final order:
 * What is a "graph" within the context of an RDF file? Why would I need one and how would I create in RDF?
 * What is "dereferencing"? Can you show us an example of it in the wild?
 * Reification:
-   * What is it?
-   * Why is it important?
-   * How would I implement it in different graph systems?
+   * What is reification?
+   * Why is reification important?
+   * How would I implement reification in different graph systems?
 * Schema.org:
    * What is Schema.org?
    * How do I navigate Schema.org’s user interface?
