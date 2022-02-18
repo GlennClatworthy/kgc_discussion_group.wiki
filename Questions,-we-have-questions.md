@@ -11,7 +11,7 @@ In progress and not in final order:
 * How can the same values or URIs be used both subjects and predicates in triples? Aren't they fundamentally different?
 * What is the difference between a URL, URI, and URN?
 * What is this hash vs. slash business?
-   * How do I point to an RDF file in a URI without using an extension like “.RDF”?
+   * How do I point to an RDF file in a URI without using an extension like “.rdf”?
    * What does it take to redirect browsers to different formats of my data?
 * If anyone can say anything about anything (the semantic web AAA slogan), how can I trust the results of combined data sources?
 * What is the difference between an RDF triple store and a property graph? Why would someone choose to use one over the other?
