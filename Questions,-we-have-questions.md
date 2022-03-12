@@ -5,7 +5,7 @@ In progress and not in final order:
 * At what point in an ontology design does a class turn into a resource? That is, how do you know that you're referring not to a group of things but to a specific thing?
 * Is there a single "right" combination of properties, classes, and resources to describe what you're modeling, or can there be many different ways of describing a collection?
 * I'm frightened by the apparent complexity of OWL (the Web Ontology Language). What problems or challenges does it solve?
-* What is the difference between an RDF class and an OWL class?
+* What is the difference between an RDFS class and an OWL class?
 * Many of the OWL-related references in particular seem to refer to logic. How much logic do I really need to know to design and use ontologies?
 * Can you give me an example of inference in action? Is it primarily used by ontology tools to check logic or can it be invoked using triple stores?
 * How can the same values or URIs be used both subjects and objects in triples? Aren't they either one thing or the other?
